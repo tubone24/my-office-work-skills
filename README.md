@@ -49,22 +49,6 @@ The skill detects office visits using:
 
 ---
 
-### 4. `remotion-video` — Create Videos Programmatically
-
-Renders MP4 videos using [Remotion](https://www.remotion.dev/) (React-based). Includes built-in compositions:
-
-| Composition | Description |
-|---|---|
-| `TitleCard` | Animated title + subtitle |
-| `SlideShow` | Sequential slide animation |
-| `CountdownTimer` | Countdown number display |
-
-**Usage:** Ask Claude to create a video.
-
-> "カウントダウン動画を10秒で作って"
-
----
-
 ## Architecture
 
 All browser-based skills (Gmail, Google Calendar) share a common Chrome automation layer located in `shared/`. They connect to your existing Chrome profile via **Chrome DevTools Protocol (CDP)**, so no API keys or OAuth setup is needed — just a logged-in Chrome browser.
@@ -74,6 +58,5 @@ All browser-based skills (Gmail, Google Calendar) share a common Chrome automati
 ├── gmail/
 ├── google-calendar/
 ├── google-maps-timeline/
-├── remotion-video/
 └── shared/          ← Chrome launcher & profile utilities
 ```
